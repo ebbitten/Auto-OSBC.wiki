@@ -1,1 +1,3 @@
-Welcome to the Auto-OSBC wiki!
+Welcome to the OS Bot COLOR Wiki!
+
+Welcome to the official documentation! Here, you will find all the information you need to get started with `OS Bot Color` (OSBC) and learn about its features and capabilities. If you wish to contribute to the project, I have provided resources and guidelines for doing so, including information on how to raise issues, request features and submit code. I'd like to extend a special thanks to Tom Schimansky for his [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) project, and [Sly Automation](https://github.com/slyautomation) for inspiring some of our computer vision solutions.
